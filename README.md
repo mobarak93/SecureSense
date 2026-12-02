@@ -43,7 +43,7 @@ SecureSense is an autonomous Healthcare SOC Assistant built on the **Google Agen
 
 ### System Diagram
 ![Code working diagram](https://raw.githubusercontent.com/mobarak93/SecureSense/main/docs/Code%20working%20diagram.png)
-### Generated with ![gitdiagram](https://gitdiagram.com/)
+### Generated with ![GitDiagram](https://gitdiagram.com/)
 
 
 ##  Diagram 
