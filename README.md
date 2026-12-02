@@ -39,7 +39,7 @@ SecureSense is an autonomous Healthcare SOC Assistant built on the **Google Agen
 ##  Architecture
 
 ### System Architecture
-![SecureSense Architecture](https://raw.githubusercontent.com/mobarak93/SecureSense/main/docs/architecture.png)
+![Code working diagram](https://raw.githubusercontent.com/mobarak93/SecureSense/main/docs/architecture.png)
 
 ### System Diagram
 !System Diagram(https://raw.githubusercontent.com/mobarak93/SecureSense/main/docs/Code%20working%20diagram.png)
